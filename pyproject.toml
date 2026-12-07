@@ -14,10 +14,10 @@ dx_to_vclin_transfer = "dx_vc_file_transfer.cli.transfer_files:main"
 
 [tool.poetry.group.dev.dependencies]
 isort = "^6.0.1"
-black = "^25.1.0"
+black = ">=25.1,<27.0"
 flake8 = "^7.3.0"
 pre-commit = "^4.2.0"
-pytest = "^8.4.1"
+pytest = ">=8.4.1,<10.0.0"
 pytest-cov = "^6.2.1"
 
 [build-system]
